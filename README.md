@@ -22,13 +22,12 @@ Encaro a tecnologia como uma ferramenta para resolver problemas: se o cenário o
 [![Angular](https://img.shields.io/badge/Angular-%23DD0031.svg?logo=angular&logoColor=white)](#) [![AWS](https://custom-icon-badges.demolab.com/badge/AWS-%23FF9900.svg?logo=aws&logoColor=white)](#) [![Cassandra](https://img.shields.io/badge/Cassandra-%231287B1.svg?logo=apache-cassandra&logoColor=white)](#) [![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?logo=Cloudflare&logoColor=white)](#) [![Django](https://img.shields.io/badge/Django-%23092E20.svg?logo=django&logoColor=white)](#) [![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=fff)](#) [![Electron](https://img.shields.io/badge/Electron-2B2E3A?logo=electron&logoColor=fff)](#) [![GraphQL](https://img.shields.io/badge/GraphQL-E10098?logo=graphql&logoColor=fff)](#) [![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?logo=kubernetes&logoColor=fff)](#) [![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?logo=mongodb&logoColor=white)](#) [![Neo4J](https://img.shields.io/badge/Neo4j-008CC1?logo=neo4j&logoColor=white)](#) [![Next](https://img.shields.io/badge/Next.js-black?logo=next.js&logoColor=white)](#) [![Nuxt](https://img.shields.io/badge/Nuxt-002E3B?logo=nuxt&logoColor=#00DC82)](#) [![React Native](https://img.shields.io/badge/React_Native-%2320232a.svg?logo=react&logoColor=%2361DAFB)](#) [![Redis](https://img.shields.io/badge/Redis-%23DD0031.svg?logo=redis&logoColor=white)](#) [![Svelte](https://img.shields.io/badge/Svelte-%23f1413d.svg?logo=svelte&logoColor=white)](#) [![SvelteKit](https://img.shields.io/badge/SvelteKit-%23f1413d.svg?logo=svelte&logoColor=white)](#) [![SQLite](https://img.shields.io/badge/SQLite-%2307405e.svg?logo=sqlite&logoColor=white)](#) [![Vue](https://img.shields.io/badge/Vue.js-4FC08D?logo=vuedotjs&logoColor=fff)](#)
 
 ## 🔍 Curiosidade
-Tenho interesse em explorar **Kali Linux** e aprofundar conhecimentos em **Cibersegurança**.
+Tenho interesse em explorar **Kali Linux** e aprofundar conhecimentos em **Pentest**.
+
+## 📊 Estatísticas
 
 <p>
   <img height="165" src="https://github-stats-extended.vercel.app/api?username=xXD4rkSoulXx&show_icons=true&include_all_commits=true&bg_color=090d16&title_color=86efac&text_color=94a3b8&icon_color=86efac&border_color=1e293b&border_radius=8" alt="GitHub Stats" />
-  &nbsp;
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=xXD4rkSoulXx&layout=compact&langs_count=6&bg_color=090d16&title_color=86efac&text_color=94a3b8&border_color=1e293b&border_radius=8" alt="Top Languages" />
-</p>
-<p>
   <img height="165" src="https://streak-stats.demolab.com?user=xXD4rkSoulXx&theme=dark&background=090d16&border=1e293b&stroke=1e293b&ring=86efac&fire=4ade80&currStreakLabel=86efac&border_radius=8" alt="GitHub Streak" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=xXD4rkSoulXx&layout=compact&langs_count=6&bg_color=090d16&title_color=86efac&text_color=94a3b8&border_color=1e293b&border_radius=8" alt="Top Languages" />
 </p>
